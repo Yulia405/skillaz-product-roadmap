@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Инициативы и календарь релизов Skillaz L&D на 2027 год">
+  <title>Skillaz L&D — Карта развития 2027</title>
+  <style>@font-face{font-family:LD Inter;src:url("../assets/0c8faa23de5c88c3b8c4.woff2") format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:LD Inter;src:url("../assets/ea91616b269a90a7e0c4.woff2") format("woff2");font-weight:600 900;font-display:swap}
+:root{color-scheme:light;--text:#16152e;--muted:#55556e;--stroke:#dddcee;--bg:#f6f5fb;--paper:#fff;--purple:#5135c5;--purple-deep:#342585;--lemon:#ffd640;--radius:22px;--font:LD Inter,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--bg);font:400 1rem/1.5 var(--font);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #6c51ef;outline-offset:3px}
+[hidden]{display:none!important}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;z-index:5;top:8px;left:8px;background:#fff;padding:8px 12px;border-radius:6px}
+.wrap{width:min(1280px,calc(100% - 88px));margin-inline:auto}
+.top{border-bottom:1px solid #e8e7f2;background:#fcfbff}
+.top-inner{min-height:73px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top-actions{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:9px;min-width:0}
+.share-control{position:relative}
+.share-button{display:grid;place-items:center;width:36px;height:36px;border:1px solid #dcd5f2;background:#eee8ff;color:#382382;border-radius:10px}
+.share-button:hover{background:#e5dcff}
+.copy-icon{position:relative;width:17px;height:18px}
+.copy-icon:before,.copy-icon:after{content:"";position:absolute;width:10px;height:12px;border:1.6px solid currentColor;border-radius:3px}
+.copy-icon:before{top:0;right:0}
+.copy-icon:after{bottom:0;left:0;background:#eee8ff}
+.share-button:hover .copy-icon:after{background:#e5dcff}
+.share-tooltip{position:absolute;z-index:5;top:calc(100% + 7px);right:0;padding:6px 9px;border-radius:7px;background:#241747;color:#fff;font-size:.8rem;white-space:nowrap;pointer-events:none;visibility:hidden;opacity:0;transition:opacity .15s}
+.share-control:hover .share-tooltip,.share-control:focus-within .share-tooltip{visibility:visible;opacity:1}
+.share-status{position:fixed;z-index:3;right:24px;bottom:24px;max-width:calc(100vw - 48px);background:#241747;color:#fff;padding:11px 15px;border-radius:13px;font-size:.9rem;box-shadow:0 10px 24px #21163d33}
+.share-status input{display:block;width:min(34rem,100%);margin-top:8px;padding:8px;font:inherit;color:#241747;background:#fff;border:0;border-radius:5px}
+@media(max-width:700px){.top-actions{gap:5px;padding-block:6px}}
+.brand{text-decoration:none;display:inline-flex;align-items:center;gap:12px;color:#191731}
+.brand-logo{font-size:26px;font-weight:850;letter-spacing:-.08em}
+.brand-logo img{display:block;width:auto;height:28px;max-width:112px;object-fit:contain}
+.brand-rule{width:1px;height:24px;background:#d7d2ec}
+.brand-suffix{font-size:18px;font-weight:750;letter-spacing:-.06em}
+.mode-switch{display:flex;align-items:center;gap:3px;background:#eeedf6;padding:4px;border-radius:14px}
+.mode-switch a,.mode-switch span{display:inline-block;padding:7px 12px;border-radius:10px;font-size:.875rem;text-decoration:none;white-space:nowrap}
+.mode-switch span{background:#fff;font-weight:720;box-shadow:0 1px 5px #20104918}
+.mode-switch a:hover{color:var(--purple)}
+.hero{position:relative;display:grid;grid-template-columns:1fr .93fr;min-height:390px;padding:51px 50px 43px;margin-top:27px;border-radius:32px;overflow:hidden;isolation:isolate;color:#fff;background:radial-gradient(ellipse at 87% 90%,#613ccc 0%,transparent 49%),radial-gradient(ellipse at 63% 0%,#3e2a76 0%,transparent 48%),linear-gradient(112deg,#191531 9%,#251b53 62%,#31236b)}
+.hero:after{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background-image:linear-gradient(115deg,transparent 58%,#afa3f004 58%),linear-gradient(#fff0 0 96%,#ffffff0d 96%),linear-gradient(90deg,#fff0 0 96%,#ffffff0d 96%);background-size:auto,32px 32px,32px 32px;mask-image:linear-gradient(85deg,transparent 27%,#000)}
+.hero-copy{align-self:center;z-index:2;position:relative}
+.hero-brand{font-size:.92rem;font-weight:720;color:#e3ddff;margin-bottom:12px}
+.hero h1{font-size:clamp(3.35rem,6.1vw,6.0rem);font-weight:780;line-height:.98;letter-spacing:-.075em;text-wrap:balance}
+.hero h1 span{display:inline-block;margin-top:.03em;color:var(--lemon)}
+.hero p{margin-top:24px;color:#e5ddff;max-width:31ch;font-size:clamp(1.02rem,1.9vw,1.26rem);line-height:1.43}
+.hero-visual{position:relative;align-self:stretch;min-height:300px;display:grid;align-items:center;padding:27px 0 25px 20px}
+.hero-visual:before,.hero-visual:after{content:"";position:absolute;pointer-events:none;border:1px solid #fff4;border-radius:45%;width:112%;height:90%;transform:rotate(-28deg);top:7%;left:-1%}
+.hero-visual:after{width:88%;height:106%;top:0;left:12%;border-color:#bca2ff67}
+.hero-shot{position:relative;z-index:1;margin:0;border:1px solid #bba8fc84;border-radius:19px;background:#332370;box-shadow:0 26px 52px #10072990;transform:rotate(-4deg);overflow:hidden}
+.hero-shot img{display:block;width:100%;height:auto;aspect-ratio:1.8;object-fit:cover;object-position:top left;background:#dfd7f8}
+.hero-shot figcaption{display:flex;align-items:center;gap:8px;font-size:.875rem;font-weight:700;letter-spacing:-.015em;padding:8px 13px;color:#f5edff}
+.hero-ai{padding:2px 7px;border-radius:6px;color:#251542;background:var(--lemon)}
+.hero-ornament{font-weight:850;line-height:1;color:#c3a9ff;display:grid;place-items:center;min-height:100%;font-size:clamp(116px,25vw,310px);letter-spacing:-.09em}
+.quarters{position:relative;margin:18px 0 41px;display:grid;gap:10px;grid-template-columns:repeat(4,1fr)}
+.quarter{width:100%;border:1px solid var(--stroke);border-radius:16px;background:var(--paper);min-height:71px;display:flex;align-items:center;justify-content:space-between;padding:11px 16px;gap:8px;text-align:left;transition:background .15s,border .15s,color .15s}
+.quarter:hover{border-color:#8f78ea}
+.quarter[aria-current="true"]{background:#221744;color:#fff;border-color:#221744}
+.quarter b{font-size:1.4rem;line-height:1;letter-spacing:-.055em}
+.quarter span{font-size:.875rem;color:var(--muted);text-align:right}
+.quarter[aria-current="true"] span{color:#e0d9fa}
+.plan{scroll-margin:20px}
+.plan-head{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:17px}
+.plan-head h2{font-size:clamp(2rem,4vw,2.7rem);font-weight:760;letter-spacing:-.055em;line-height:1.1}
+.plan-head p{margin-top:9px;color:var(--muted);max-width:62ch}
+.plan-state{font-size:.875rem;font-weight:720;white-space:nowrap;border-radius:999px;background:#ebe6ff;color:#4b348d;padding:7px 12px}
+.releases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:29px}
+.release{display:block;text-decoration:none;background:#fff;border:1px solid var(--stroke);border-radius:17px;padding:13px 15px}
+a.release:hover{border-color:#8f78ea}
+.release strong{display:block;color:#2c2257;font-size:1.05rem}
+.release time,.release .release-date{display:block;color:var(--muted);font-size:.9rem}
+.filters{display:grid;gap:14px;border:1px solid var(--stroke);border-radius:var(--radius);background:#fff;padding:16px;margin-bottom:24px}
+.filter-row{display:flex;align-items:stretch;gap:12px;flex-wrap:wrap}
+.search{display:flex;align-items:center;gap:13px;flex:1 1 270px;min-height:44px;background:#f8f7fd;border:1px solid var(--stroke);border-radius:12px;padding:0 14px}
+.search:focus-within{border-color:#8f78ea}
+.search input{min-width:0;width:100%;border:0;background:transparent;padding:9px 0;color:var(--text);outline:none}
+.search input:focus-visible{outline:none}
+.search-icon{flex:0 0 14px;height:14px;border:2px solid #6f6688;border-radius:50%;position:relative}
+.search-icon:after{content:"";position:absolute;height:6px;width:2px;border-radius:2px;background:#6f6688;right:-3px;bottom:-4px;transform:rotate(-42deg)}
+.scope{display:flex;gap:2px;align-items:center;background:#f2effa;padding:3px;border-radius:12px}
+.scope button{border:0;color:#57516b;background:transparent;border-radius:9px;padding:7px 12px;font-size:.9rem}
+.scope button[aria-pressed=true]{color:var(--purple-deep);background:#fff;font-weight:740;box-shadow:0 1px 4px #32254c18}
+.select{display:flex;align-items:center;position:relative}
+.select select{min-height:44px;min-width:136px;padding:6px 29px 6px 12px;border:1px solid var(--stroke);border-radius:12px;appearance:none;background:#fff;font-size:.9rem;font-weight:650}
+.select:after{content:"";position:absolute;width:7px;height:7px;border:solid #645982;border-width:0 2px 2px 0;right:13px;top:17px;transform:rotate(45deg);pointer-events:none}
+.pills{display:flex;gap:7px;flex-wrap:wrap}
+.pill{font-size:.875rem;background:#fff;border:1px solid var(--stroke);padding:6px 11px;border-radius:999px}
+.pill:hover{border-color:#8f78ea}
+.pill[aria-pressed=true]{background:#eae2ff;border-color:#d3c4ff;color:#37227e;font-weight:750}
+.section-head{display:flex;align-items:baseline;gap:14px;justify-content:space-between;margin:0 0 12px}
+.section-head h2{font-size:1.54rem;letter-spacing:-.035em}
+.section-head span{font-size:.875rem;color:var(--muted)}
+.discovery{margin-top:42px;padding:22px;border:1px solid var(--stroke);border-radius:var(--radius);background:#f0ecfa}
+.discovery .section-head{margin-bottom:5px}
+.discovery>p{margin-bottom:16px;color:var(--muted)}
+@media(max-width:700px){.discovery{padding:14px}}
+.group-title{font-size:1.12rem;margin:20px 0 10px;color:var(--purple-deep)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
+.card{--tint:#eee8ff;--ink:#513591;display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid var(--stroke);border-radius:var(--radius);background:var(--paper);transition:border-color .15s,box-shadow .15s;position:relative}
+.card:hover{border-color:#b3a5e5;box-shadow:0 12px 26px #3926590c}
+[data-module="learning"]{--tint:#eee8ff;--ink:#5538a3}
+[data-module="ai"]{--tint:#e7dafa;--ink:#4e258d}
+[data-module="assessment"]{--tint:#e7ebff;--ink:#313e8a}
+[data-module="idp"]{--tint:#fae8f4;--ink:#8a3066}
+[data-module="onboarding"]{--tint:#dcf4eb;--ink:#216556}
+[data-module="platform"]{--tint:#fff4ce;--ink:#6e4a0f}
+[data-module="portal"]{--tint:#e6eeff;--ink:#2c5098}
+[data-module="goals"]{--tint:#f6e8fe;--ink:#713683}
+.cover{border:0;border-bottom:1px solid #dfd6f1;background:var(--tint);display:block;text-align:left;width:100%;padding:13px 13px 0;overflow:hidden;aspect-ratio:2.08}
+.cover img{display:block;width:100%;height:auto;max-height:100%;object-fit:cover;object-position:top left;border-radius:12px 12px 0 0;border:1px solid #20184225;border-bottom:0;box-shadow:0 7px 18px #3a266c2c}
+.course-cover{position:relative;isolation:isolate;padding:12px 16% 0 13px;background:radial-gradient(ellipse at 87% 35%,#d1bcff,transparent 58%),var(--tint)}
+.cover-desktop{display:block;position:relative}
+.cover-desktop img{width:100%;aspect-ratio:1.75;object-fit:cover}
+.phone-frame{position:relative;display:block;padding:13px 5px 5px;border:1px solid #493968;border-radius:20px;background:#1c1534;box-shadow:0 9px 22px #24174448}
+.phone-frame:before{content:"";position:absolute;top:5px;left:40%;width:20%;height:2px;border-radius:3px;background:#a49abb}
+.phone-frame img,.gallery .phone-frame img{width:100%;height:auto;display:block;border:0;border-radius:13px;background:#fff;box-shadow:none}
+.course-cover .phone-frame{position:absolute;z-index:1;right:6%;top:9%;width:25%;border-radius:12px;padding:8px 3px 3px;transform:rotate(5deg)}
+.course-cover .phone-frame:before{top:3px;height:2px}
+.course-cover .phone-frame img{border-radius:7px;min-height:0}
+.card-inner{padding:17px;display:flex;flex-direction:column;gap:9px;flex:1}
+.meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;color:var(--muted)}
+.module-tag,.client-tag,.provisional{font-size:.82rem;border-radius:7px;padding:5px 8px;line-height:1.15}
+.module-tag{font-weight:760;color:var(--ink);background:var(--tint)}
+.client-tag{color:#5d4c73;background:#f3eef8}
+.provisional{background:#fff4cc;color:#67480b}
+.card h3{line-height:1.15;font-size:1.26rem;font-weight:760;letter-spacing:-.035em}
+.card h3 button{padding:0;border:0;text-align:left;background:transparent;font:inherit;letter-spacing:inherit}
+.card h3 button:hover{color:var(--purple)}
+.card p{color:var(--muted);font-size:.96rem;line-height:1.43}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:6px}
+.more{background:#f2effd;color:var(--purple-deep);font-weight:720;padding:6px 10px;border:0;border-radius:9px;font-size:.86rem}
+.more:hover{background:#e9e0ff}
+.issue-link{font-size:.84rem;text-underline-offset:3px;color:var(--muted);white-space:nowrap}
+.issue-link:hover{color:var(--purple)}
+.empty{border:1px dashed #c9c1e0;border-radius:var(--radius);background:#fff8;padding:26px;color:var(--muted)}
+.empty h3{margin-bottom:5px;color:var(--text);font-size:1.15rem}
+.reset{margin-top:12px}
+.footer{margin-top:50px;border-top:1px solid var(--stroke);background:#f0edf8;color:#595470;font-size:.875rem}
+.footer .wrap{padding:20px 0;display:flex;gap:12px;justify-content:space-between}
+.footer span:first-child{font-weight:750;color:#292047}
+.dialog{width:min(820px,calc(100% - 32px));max-height:calc(100dvh - 45px);padding:0;border:1px solid var(--stroke);border-radius:24px;background:#fff;color:var(--text);box-shadow:0 25px 100px #1c133f54}
+.dialog::backdrop{background:#19122eb0}
+.dialog-wide{width:min(1120px,calc(100% - 32px))}
+.drawer{padding:28px;position:relative}
+.close{z-index:2;position:sticky;top:0;float:right;display:grid;place-items:center;width:37px;height:37px;border:1px solid var(--stroke);border-radius:10px;background:#faf8ff;font-size:1.6rem;line-height:1}
+.close:hover{background:#ebe1ff}
+.detail-body h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.08;letter-spacing:-.052em;margin:12px 36px 12px 0}
+.detail-body>p{color:var(--muted);font-size:1.05rem;max-width:58ch}
+.detail-body h3{margin:24px 0 8px;font-size:1.1rem}
+.detail-body ul{margin:0;padding-left:22px}
+.detail-body li+li{margin-top:6px}
+.detail-body li a{color:var(--purple-deep);text-underline-offset:3px}
+.detail-body .expanded-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0;list-style:none}
+.detail-body .expanded-features li{margin:0;padding:12px;border:1px solid var(--stroke);border-radius:11px;background:#faf9fe}
+.expanded-features p{margin-top:5px;color:var(--muted);font-size:.92rem}
+.gallery-jump{margin-top:12px}
+@media(max-width:620px){.detail-body .expanded-features{grid-template-columns:minmax(0,1fr)}}
+.gallery{display:grid;gap:12px;margin-top:24px}
+.gallery figure{margin:0}
+.gallery .portrait{width:min(100%,410px);margin-inline:auto}
+.gallery img{width:100%;height:auto;display:block;border:1px solid var(--stroke);border-radius:13px}
+.gallery figcaption{margin-top:3px;color:var(--muted);font-size:.86rem}
+.gallery figcaption a{margin-inline-start:6px;color:var(--purple-deep);text-underline-offset:3px}
+.device-gallery{align-items:start;gap:16px}
+.device-gallery.both-devices{grid-template-columns:minmax(0,2.1fr) minmax(0,1fr)}
+.device-pane{display:grid;min-width:0;gap:13px}
+.device-pane h3{margin:0;font-size:1rem}
+.mobile-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:20px;padding:15px;border-radius:17px;background:#f1edfc}
+.mobile-gallery figure{width:min(100%,237px);margin-inline:auto}
+.mobile-gallery figcaption{margin-top:8px;text-align:center}
+@media(max-width:610px){.device-gallery.both-devices{grid-template-columns:minmax(0,1fr)}.mobile-gallery{padding:10px;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(108px,100%),1fr))}}
+.detail-sources{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+.detail-sources a{background:#f2edfc;color:#453189;text-decoration:none;padding:8px 10px;font-size:.875rem;border-radius:8px;font-weight:700}
+.detail-sources a:hover{text-decoration:underline}
+.alpha-note{padding:11px 13px;margin:12px 0 0;border:1px solid #efe4c5;background:#fff9e6;border-radius:10px;color:#634d17}
+@media(max-width:1020px){.hero{padding-inline:34px}.quarter{padding:11px 12px}.quarter b{font-size:1.18rem}.quarter span{font-size:.82rem}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.wrap{width:calc(100% - 32px)}.top-inner{min-height:64px}.hero{grid-template-columns:1fr;min-height:0;padding:27px 22px 22px;margin-top:16px;border-radius:24px}.hero h1{font-size:clamp(2.85rem,10vw,4.2rem)}.hero p{margin-top:16px}.hero-visual{min-height:0;padding:19px 12px 8px}.hero-visual:before,.hero-visual:after{height:80%}.hero-ornament{display:none}.hero-shot{transform:rotate(-3deg)}.quarters{gap:6px;margin:13px 0 29px}.quarter{padding:9px 5px;min-height:51px;flex-direction:column;justify-content:center;text-align:center;gap:4px}.quarter span{text-align:center;font-size:.73rem;line-height:1;color:var(--muted)}.mode-switch a,.mode-switch span{padding:6px 7px;font-size:.75rem}.brand-logo{font-size:22px}.brand-logo img{height:22px;max-width:87px}.brand{gap:7px}.brand-suffix{font-size:16px}.plan-state{font-size:.75rem;padding:5px 8px}.release{padding:8px}.release time,.release .release-date{font-size:.82rem}.releases{gap:6px}.filters{padding:11px}.scope{flex:1}.scope button{flex:1}.select select{min-width:118px}.drawer{padding:20px}}
+@media(max-width:470px){.grid{grid-template-columns:minmax(0,1fr)}.cover{aspect-ratio:2.24}.card-inner{padding:15px}.hero-shot img{aspect-ratio:2.0}.quarter span{font-size:.66rem}.plan-head{gap:7px}.plan-head p{font-size:.9rem}.filters .pills{gap:6px}.pill{font-size:.83rem;padding:5px 8px}.search input{font-size:.9rem}.filter-row{gap:8px}.footer .wrap{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+:root{--text:#0c0b23;--lemon:#ffc804}
+.quarter{text-decoration:none}
+</style>
+</head>
+<body>
+  <a class="skip" href="#plan">К плану</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#" aria-label="Skillaz L&D, к началу страницы"><span class="brand-logo"><img src="../assets/e5fc6887406f3a1d71b7.svg" alt="Skillaz" width="79" height="28"></span><span class="brand-rule"></span><span class="brand-suffix">L&amp;D</span></a>
+      <div class="top-actions">
+        <nav id="mode-switch" class="mode-switch" aria-label="Версии карты" hidden><a>Внутренняя</a><span aria-current="page">Для клиентов</span></nav>
+        
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <section class="hero" aria-labelledby="main-title">
+        <div class="hero-copy">
+          <div class="hero-brand">Skillaz L&amp;D</div>
+          <h1 id="main-title">Карта развития<br><span>2027</span></h1>
+          <p>Что меняется в обучении, оценке, адаптации и развитии сотрудников.</p>
+        </div>
+        <div class="hero-visual"><figure class="hero-shot"><img src="../assets/7bb760817c395cd7fa40.png" alt="Чат Skillaz AI на главной странице" fetchpriority="high"><figcaption><span class="hero-ai">AI-driven</span> Чат Skillaz AI</figcaption></figure></div>
+      </section>
+      <nav class="quarters" aria-label="Кварталы 2027 года" id="quarters"></nav>
+      <section id="plan" class="plan" aria-labelledby="plan-title">
+        <div class="plan-head">
+          <div><h2 id="plan-title"></h2><p id="plan-copy"></p></div>
+          <span class="plan-state" id="plan-state"></span>
+        </div>
+        <div id="release-strip" class="releases" aria-label="Календарь релизов"></div>
+        <div id="filters" class="filters">
+          <div class="filter-row">
+            <label class="search"><span class="search-icon" aria-hidden="true"></span><span class="sr">Поиск по названию инициативы или задачи</span><input id="query" type="search" placeholder="Поиск по названию инициативы или задачи" autocomplete="off"></label>
+            
+          </div>
+          <div id="modules" class="pills" role="group" aria-label="Фильтр по модулям"></div>
+        </div>
+        <div id="initiative-heading" class="section-head"><h2>Инициативы</h2><span id="results" role="status" aria-live="polite"></span></div>
+        <div id="initiatives"></div>
+        <section id="discovery" class="discovery" aria-labelledby="discovery-title" hidden>
+          <div class="section-head"><h2 id="discovery-title">Discovery</h2><span id="discovery-results"></span></div>
+          <p>Инициативы на этапе исследования. Сроки определим после проработки.</p>
+          <div id="discovery-items" class="grid"></div>
+        </section>
+      </section>
+    </div>
+  </main>
+  <footer class="footer"><div class="wrap"><span>Skillaz L&amp;D</span><span>План развития на 2027 год</span></div></footer>
+  <dialog id="detail" class="dialog" aria-labelledby="detail-title">
+    <div class="drawer"><button class="close" type="button" aria-label="Закрыть карточку">×</button><div id="detail-content"></div></div>
+  </dialog>
+  
+  <script type="application/json" id="plan-data">{"view":"client","quarters":[{"id":1,"copy":"Состав инициатив на квартал. Распределение по релизам появится после планирования.","releases":[{"version":"0.83","date":"2027-02-16"},{"version":"0.84","date":"2027-03-23"},{"version":"0.85","date":"2027-04-20"}]},{"id":2,"copy":"Плановые даты релизов.","releases":[{"version":"0.86","date":"2027-05-20"},{"version":"0.87","date":"2027-06-29"},{"version":"0.88","date":"2027-07-27"}]},{"id":3,"copy":"Плановые даты релизов.","releases":[{"version":"0.89","date":"2027-08-24"},{"version":"0.90","date":"2027-09-21"},{"version":"0.91","date":"2027-10-19"}]},{"id":4,"copy":"Плановые даты релизов.","releases":[{"version":"0.92","date":"2027-11-23"},{"version":"0.93","date":"2027-12-21"},{"version":"0.94","date":null}]}],"initiatives":[{"id":"initiative-1","quarter":1,"release":null,"module":"assessment","modules":[],"title":"Банк вопросов","summary":"Единый каталог вопросов для тестов, с поиском, темами, импортом и экспортом.","detail":"Методологи смогут повторно использовать вопросы в тестах, собирать тесты из секций и задавать случайную выборку для каждой секции. В отчётах сохранятся формулировки и ответы из конкретной попытки.","images":[{"alt":"Банк вопросов — список вопросов и дерево тем","src":"../assets/0b3af0362e6bbccfbab4.png"},{"alt":"Фильтрация по типу вопроса","src":"../assets/af4efc33e91761d6e466.png"},{"alt":"Выбор тестов для фильтра","src":"../assets/0dfd3298fc1bc7eead38.png"},{"alt":"Импорт вопросов из XLSX","src":"../assets/fd57025b24cff5e0b4e6.png"},{"alt":"Прохождение теста по секциям","src":"../assets/f8128d66e550d5370ede.png"}],"features":["Единый каталог для хранения и повторного использования вопросов","Поиск, фильтрация, сортировка в банке вопросов","Доработка файла импорта для загрузки вопросов в банк вопросов","Массовые действия с темами и вопросами в банке вопросов","Экспорт вопросов из банка вопросов","Версионность вопросов и исторические данные попыток теста","Секции в редакторе теста","Случайная выдача вопросов по секциям теста","Прохождение теста с секциями","Исторические данные вопросов и секции в отчете по тестам","Настройка доступности банка вопросов"]},{"id":"initiative-2","quarter":1,"release":null,"module":"assessment","modules":[],"title":"Оценочные листы","summary":"Шаблоны и сессии для оценки того, как сотрудник справляется с рабочими задачами.","detail":"HR и руководители смогут создавать и публиковать шаблоны, настраивать шкалы и обратную связь, проводить оценку по листу и назначать действия по результатам.","images":[{"alt":"Оценочные листы — каталог шаблонов","src":"../assets/c81cb39f14da283ae71f.png"},{"alt":"Оценочные листы — критерии оценки","src":"../assets/c31f024ff0121bfe5ede.png"},{"alt":"Оценочные листы — результат сессии","src":"../assets/a46deb5095b5229fddb7.png"}],"features":["Шаблоны: Создание и публикация шаблона оценочного листа","Шаблоны: Поиск и просмотр готовых шаблонов","Шаблоны: Настройка блока «Что заполнить до начала оценки» в шаблоне","Шаблоны: Настройка блока «Обратная связь» в шаблоне","Шаблоны: Предпросмотр шаблонов","Шаблоны: Архивация и удаление шаблонов","Сессии: Запустить или запланировать оценку","Сессии: Управлять созданными сессиями оценок","Сессии: Провести оценку по листу","Шкалы для оценочных листов","Правила автозапуска: Настроить действия после завершения сессии"]},{"id":"initiative-3","quarter":1,"release":null,"module":"learning","modules":[],"title":"Новая страница курса и плеер","summary":"Обновление структуры и вкладок страницы курса, просмотр статей, видео и файлов.","detail":"В Q1 обновляем структуру страницы курса, навигацию и вкладки, а также экраны просмотра статей, видео и файлов. Редизайн прохождения тестов, заданий и SCORM вынесен в Discovery.","images":[{"alt":"Курс с ограничением попыток","device":"desktop","src":"../assets/4ce0f80391be91f493da.png"},{"alt":"Страница курса на десктопе","device":"desktop","src":"../assets/9df9becf68db580b9aac.png"},{"alt":"Мобильная страница курса","device":"mobile","src":"../assets/7f96ad8dba33a3970275.png"},{"alt":"Курс завершён на мобильном","device":"mobile","src":"../assets/f31de54b9b1c944a2b04.png"}],"features":["Страница курса - общая структура, шапка и навигация","Страница курса - содержание курса и статусы элементов","Страница курса - обложка, параметры назначения, автор и кураторы","Страница курса - вкладки «О курсе» и «Материалы»","Страница курса - коммуникация по курсу (комментарии и чат с куратором)","Страница курса - статус прохождения и доступные действия","Страница курса - ограниченное количество попыток и повторное прохождение","Редизайн страницы прохождения статьи в курсе","Редизайн страницы прохождения видео в курсе","Редизайн страницы прохождения файла в курсе"]},{"id":"initiative-4","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Управление наставничеством","summary":"Наставничество от настройки программы и выбора наставника до согласований и уведомлений.","detail":"Администраторы смогут управлять программой и реестром, а руководители — видеть наставничество в «Моей команде» и согласовывать заявки. При выборе наставника учитываются его рейтинг и загрузка.","images":[{"alt":"Настройка критериев подачи заявки на наставничество","src":"../assets/5312778000a1c3276577.png"}],"features":["Конструктор программы наставничества и управление настройками из интерфейса","Редизайн админки управления наставничеством","Рейтинг и загруженность при выборе наставника","Процесс согласования заявки на наставничество руководителем","Наставничество в разделе «Моя команда» и ролевая модель на работу с наставниками","Уведомление о зачислении в реестр наставников","Доработка автособытий для работы с наставничеством","Уведомления о согласовании заявки на наставничество"]},{"id":"initiative-5","quarter":1,"release":null,"module":"ai","modules":[],"title":"Skillaz AI · ИИ-тьютор","summary":"Помощь с учебным материалом, подбор обучения под рабочую задачу и тренировка.","detail":"Тьютор объясняет сложные места со ссылкой на источник, подбирает материалы и рабочие шаги под цель сотрудника и помогает отработать знания с разбором ответа.","images":[{"alt":"Чат Skillaz AI на главной странице","src":"../assets/7bb760817c395cd7fa40.png"},{"alt":"Вход в Skillaz AI со страницы курса","src":"../assets/fe14235a9edd80c55b30.png"}],"features":["Объяснять учебный материал и показывать источник","ИИ-тьютор — подобрать обучение и рабочие шаги по задаче или цели","Проводить тренировку по материалу и разбирать ответ"]},{"id":"initiative-6","quarter":1,"release":null,"module":"ai","modules":[],"title":"Поиск по обучению и базе знаний","summary":"Единый поиск по доступным курсам, программам и материалам, включая поиск по смыслу.","detail":"Развиваем полнотекстовый поиск по обучению и смысловой поиск с ответами по корпоративным материалам. В скоупе также краткие выжимки из SCORM.","images":[{"alt":"Ответ Skillaz AI с подборкой материалов","src":"../assets/eecf9c56804767826825.png"},{"alt":"Быстрые действия для поиска материалов","src":"../assets/31365b474e5a7dbacca1.png"},{"alt":"Полный список найденных материалов","src":"../assets/5c2725026c4d3a57e1ae.png"}],"features":["Полнотекстовый поиск по обучению и базе знаний","Skillaz AI — смысловой поиск и ответы по корпоративным материалам","Краткие выжимки из SCORM"]},{"id":"initiative-7","quarter":1,"release":null,"module":"ai","modules":[],"title":"Генерация SCORM-курсов с AI","summary":"Из библиотеки SCORM можно перейти к генерации интерактивного курса.","detail":"Администраторы с нужным правом смогут открыть кабинет генерации кнопкой «Создать курс с AI». В первой версии готовый ZIP нужно скачать и загрузить в Skillaz L&D вручную.","images":[{"alt":"Запуск генерации курса из библиотеки SCORM","src":"../assets/060fd18cd24b27618485.png"}],"features":[]},{"id":"initiative-8","quarter":1,"release":null,"module":"platform","modules":[],"title":"Единый раздел «Справочники»","summary":"Настройки графиков, бизнес-ролей, офисов и справочников целей в одном месте.","detail":"Администратор получает единый раздел и общие инструменты для работы со значениями. Это упрощает навигацию и управление данными, которые используются в разных модулях.","images":[{"alt":"Единый список справочников","src":"../assets/df64e710ce815231a91f.png"},{"alt":"Список значений справочника «Адреса»","src":"../assets/5159f1c60215851a4a95.png"},{"alt":"Добавление бизнес-роли","src":"../assets/3833db055ec7d001366f.png"}],"features":["Раздел управления справочниками Skillaz L&D","Общие компоненты страницы управления значениями справочника","Перенести управление графиками работы в общий раздел «Справочники»","Перенести управление бизнес-ролями в общий раздел «Справочники»","Перенести управление адресами офисов в общий раздел «Справочники»","Перенести управление категориями целей в общий раздел «Справочники»","Перенести управление функциями целей в общий раздел Справочники"]},{"id":"initiative-9","quarter":1,"release":null,"module":"platform","modules":[],"title":"Управление функциями и настройками из интерфейса","summary":"Администратор сможет управлять функциями, интеграциями, баннерами и настройками профиля из интерфейса.","detail":"В интерфейс выносим управление модулями и отдельными функциями, настройки импорта из ATS и Портала, баннеры, профиль сотрудника и интеграцию мероприятий с календарями.","images":[],"features":["Настройка импорта кандидатов из ATS Skillaz","Управление глобальными настройками функций в интерфейсе","Конструктор баннеров","Настройки обучения: блок «Интеграция мероприятий с календарем» (Google + Outlook)","«Настройки компании» в боковом меню Skillaz L&D","Управление настройками профиля сотрудника","Настройка импорта сотрудников из Портала Skillaz","Добавить тумблеры ИИ-ассистента и витрины вакансий в «Модули системы»"]},{"id":"initiative-10","quarter":1,"release":null,"module":"platform","modules":[],"title":"Обновлённый раздел «Пользователи»","summary":"Новый список, карточка сотрудника, фильтры и действия над пользователями.","detail":"Приводим создание и редактирование пользователей, фильтрацию и действия в списке к единому интерфейсу.","images":[{"alt":"Обновлённый список сотрудников","src":"../assets/cbd237d94a8620f7f8d3.png"},{"alt":"Фильтры списка сотрудников","src":"../assets/20b8a110695b4b5fc1db.png"},{"alt":"Добавление сотрудника","src":"../assets/109e240f8c5e3d0731d9.png"}],"features":["Фильтрация списка сотрудников в разделе \"Пользователи\"","Редизайн списка пользователей","Редизайн карточки создания и редактирования пользователя","Действия над пользователями в списке в разделе \"Пользователи\""]},{"id":"initiative-11","quarter":1,"release":null,"module":"portal","modules":["goals"],"title":"Настройка Портала из админки","summary":"Стартовый шаблон компании и настройка процессов Портала из интерфейса.","detail":"В объёме меню и профиль новой компании, справочники и уведомления, настройки и запуск KPI и целеполагания, шаблоны 9-бокса и подключение результатов 360° к Performance Review.","images":[{"alt":"Редактор меню Портала для новой компании","src":"../assets/6ff735a34fd1f1796c74.png"},{"alt":"Переключатель продуктов в настройках меню Портала","src":"../assets/bedb2de4f31080eca5b2.png"}],"features":["Готовое меню новой компании и переключатель продуктов","Стартовый шаблон компании в Портале","Визуальный конструктор процесса целеполагания","Редактор шаблонов 9-бокса","Профиль сотрудника по умолчанию для нового стенда","Настройка справочников компании","Настройка и запуск KPI из админки","Управление уведомлениями в шаблонах Портала","Подключение LMS 360 в админке Performance Review","Запуск целеполагания из админки"]},{"id":"initiative-12","quarter":1,"release":null,"module":"assessment","modules":[],"title":"Визуальный редактор опросов","summary":"Методолог сможет увидеть и настроить логику ветвления опроса в редакторе.","images":[],"features":[]},{"id":"initiative-13","quarter":1,"release":null,"module":"learning","modules":[],"title":"Курсы в «Моей команде»","summary":"Подробная статистика прохождения курсов по сотрудникам команды.","detail":"Руководитель сможет открыть курс сотрудника в разделе «Моя команда» и увидеть состав курса и результаты по отдельным материалам, включая баллы и проценты. В инициативу также входит автоматическое завершение прохождения курса, теста и задания.","images":[{"alt":"Обучение команды · сроки, просрочки и прогресс по сотрудникам","src":"../assets/e9c69d21869f0f1e8547.png"},{"alt":"Назначения сотрудника · статусы, сроки и результаты курсов","src":"../assets/a46fa35fc0c7c03694d3.png"},{"alt":"Карточка курса · зачтённый, последний и лучший результаты, прогресс по материалам","src":"../assets/5e41841a5d2f9c1d032a.png"},{"alt":"Материалы, требующие внимания · баллы теста и число попыток","src":"../assets/d887610e987837133de4.png"},{"alt":"Вкладка «Контент» · прохождение, средний балл и просрочки по курсам","src":"../assets/10943fdd9517198b6575.png"}],"features":["Автоматическое завершение прохождения курса, теста и задания","Детальная статистика по материалам курса в разделе «Моя команда»"]},{"id":"initiative-14","quarter":1,"release":null,"module":"assessment","modules":[],"title":"Редактирование опросов с ветвлением","summary":"Порядок вопросов в опросе с ветвлением можно будет менять при редактировании.","images":[],"features":[]},{"id":"initiative-15","quarter":1,"release":null,"module":"assessment","modules":[],"title":"Возврат к предыдущим вопросам в опросах","summary":"Респондент сможет вернуться к пройденному вопросу в опросе с ветвлением и уточнить ответ.","images":[],"features":[]},{"id":"initiative-16","quarter":1,"release":null,"module":"learning","modules":[],"title":"Даты тренингов и вебинаров в отчёте","summary":"Уточняем логику вывода дат в отчёте по назначениям и прохождению курсов для тренингов и вебинаров.","images":[],"features":[]},{"id":"initiative-17","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Уточнение ролей в адаптации","summary":"Разводим роли менеджера, HRBP и PEL в процессе адаптации.","images":[],"features":["Разделение ролей менеджера, HRBP и PEL"]},{"id":"initiative-18","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Проверки перед автоназначением адаптации","summary":"Автособытие проверит список исключённых сотрудников перед назначением плана адаптации.","detail":"Если администратор перенёс сотрудника в список «Исключённые», автособытие пропустит его при назначении плана.","images":[],"features":[]},{"id":"initiative-19","quarter":1,"release":null,"module":"platform","modules":[],"title":"Группировка условий автособытий","summary":"Наборы условий можно будет объединять в группы при настройке автособытия.","images":[],"features":[]},{"id":"initiative-20","quarter":1,"release":null,"module":"platform","modules":[],"title":"Дни в группе как условие автособытия","summary":"Автособытие сможет отбирать пользователей по сроку участия в группе.","images":[],"features":[]},{"id":"initiative-21","quarter":1,"release":null,"module":"platform","modules":[],"title":"Очистка групп через автособытия","summary":"При очистке группы удаляются пользователи, которые больше не соответствуют условиям группы.","images":[],"features":[]},{"id":"initiative-22","quarter":1,"release":null,"module":"platform","modules":[],"title":"Результаты оценки из ATS в профиле","summary":"После передачи кандидата в Skillaz L&D результаты оценки из ATS будут доступны в профиле сотрудника.","images":[],"provisional":"Резерв Q1","features":[]},{"id":"initiative-23","quarter":1,"release":null,"module":"platform","modules":[],"title":"Статус пользователя как условие автособытия","summary":"При настройке автособытия можно будет отбирать пользователей по статусу.","images":[],"features":[]},{"id":"initiative-24","quarter":1,"release":null,"module":"platform","modules":[],"title":"Условие «ИЛИ» в автособытиях","summary":"Одно автособытие сможет выполнять действие по одному из нескольких условий.","images":[],"features":[]},{"id":"initiative-25","quarter":1,"release":null,"module":"platform","modules":[],"title":"Участие в группе как условие автособытия","summary":"Принадлежность пользователя к группе можно использовать для отбора в автособытии.","images":[],"features":[]},{"id":"initiative-26","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Контрольные точки в календаре","summary":"К письму о контрольной точке прикладывается ICS-файл для добавления события в календарь.","images":[],"features":[]},{"id":"initiative-27","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Дата завершения цели адаптации","summary":"При создании цели по умолчанию подставляется дата завершения плана.","images":[],"features":[]},{"id":"initiative-28","quarter":1,"release":null,"module":"portal","modules":[],"title":"Виджет ИПР в цифровом профиле","summary":"Сотрудник, руководитель и HR смогут видеть ИПР в цифровом профиле.","images":[{"alt":"Виджет плана развития и карьерных действий","device":"panel","src":"../assets/5098af04b9ad861e9ea2.png"}],"provisional":"Резерв Q1","features":[]},{"id":"initiative-29","quarter":1,"release":null,"module":"platform","modules":[],"title":"Настройка новых системных уведомлений","summary":"Новые каналы доставки по умолчанию выключены до настройки администратором.","detail":"Администратор сначала проверяет новый системный шаблон и явно включает нужные каналы на своём стенде. После этого шаблон начинает отправлять уведомления.","images":[],"features":[]},{"id":"initiative-30","quarter":1,"release":null,"module":"assessment","modules":[],"title":"Целевые значения в веб-отчёте по оценке","summary":"Целевые значения индикаторов будут отображаться в веб-отчёте по оценке.","images":[],"features":[]},{"id":"initiative-31","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Условия завершения адаптации","summary":"В плане можно задать порог прогресса и обязательные к выполнению элементы.","detail":"Условия можно включать независимо в шаблоне и в доступном для редактирования назначенном плане. Это позволяет задавать разные правила для адаптации, стажировки и наставничества.","images":[{"alt":"Условия завершения адаптации — порог прогресса и обязательные элементы","src":"../assets/134921a4a9f1ae842603.png"},{"alt":"Настройка завершения при выполнении хотя бы одного условия","src":"../assets/39e1506aa154384af105.png"}],"features":[]},{"id":"initiative-32","quarter":1,"release":null,"module":"learning","modules":[],"title":"Архивные назначения в отчёте","summary":"В отчёте по назначениям курсов появится отметка об архивных назначениях.","images":[],"features":[]},{"id":"initiative-33","quarter":1,"release":null,"module":"platform","modules":["learning"],"title":"Единая логика часовых поясов","summary":"Дата и время онлайн-мероприятий согласованно отображаются для пользователей в разных часовых поясах.","images":[],"features":[]},{"id":"initiative-34","quarter":1,"release":null,"module":"platform","modules":[],"title":"Корпоративный вход для администраторов","summary":"Администратор сможет входить в бэкофис с корпоративной учётной записью на стендах с SSO.","images":[],"features":[]},{"id":"initiative-35","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Необязательные поля в целях и контрольных точках","summary":"Описания целей, результатов и внутренний отчёт контрольной точки можно будет оставлять пустыми.","images":[],"features":[]},{"id":"initiative-36","quarter":1,"release":null,"module":"learning","modules":[],"title":"Пересчёт прогресса после обновления курса","summary":"При удалении обязательного материала пересчитывается прохождение активных назначений.","images":[],"features":[]},{"id":"initiative-37","quarter":1,"release":null,"module":"idp","modules":[],"title":"Развивающие действия из индикаторов","summary":"В ИПР можно будет подтягивать развивающие действия из индикаторов компетенций.","detail":"При выборе компетенций система учитывает связанные индикаторы и предлагает действия, которые привязаны к ним. Так при составлении плана виден более полный набор действий для развития.","images":[],"features":[]},{"id":"initiative-38","quarter":1,"release":null,"module":"assessment","modules":[],"title":"Смена статуса назначения оценки","summary":"Дорабатываем поведение при смене статуса назначения, в том числе при ручном выборе респондентов.","images":[],"features":[]},{"id":"initiative-39","quarter":1,"release":null,"module":"platform","modules":[],"title":"Управление переводами","summary":"Администратор сможет выбрать язык по умолчанию, запускать автоперевод и смотреть историю изменений.","images":[],"features":["История изменений в ключах переводов","Автоперевод языка","Дефолтный язык системы"]},{"id":"initiative-40","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Сохранение чек-листа при замене участника","summary":"Выполненные задачи сохраняются при замене руководителя или помощника в плане адаптации.","images":[],"features":[]},{"id":"initiative-41","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Переход к участникам из контрольной точки","summary":"Из выбора ответственного можно перейти к составу участников плана.","images":[],"features":[]},{"id":"initiative-42","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Бизнес-роль при назначении помощников","summary":"Создание бизнес-роли прямо в процессе массового назначения помощников.","images":[{"alt":"Добавление бизнес-роли при назначении помощников","src":"../assets/7f0cbaef19a3018c9660.png"},{"alt":"Форма создания бизнес-роли","src":"../assets/ce9e5d87a7e9e9c94f04.png"}],"features":[]},{"id":"initiative-43","quarter":1,"release":null,"module":"platform","modules":["onboarding"],"title":"Ролевая модель и подчинённость","summary":"Прямая подчинённость в «Моей команде» и поддержка ролевой модели в автособытиях.","images":[],"features":["Прямая подчинённость в разделе «Моя команда»","Ролевая модель в автособытиях"]},{"id":"initiative-44","quarter":1,"release":null,"module":"learning","modules":[],"title":"Сертификат за программу обучения","summary":"Сотрудник сможет получить сертификат за прохождение программы целиком.","detail":"Администратор включает выдачу сертификата в настройках программы. По умолчанию опция выключена. Сценарий выдачи соответствует сертификатам за отдельные курсы.","images":[],"features":[]},{"id":"initiative-45","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Очередь назначения планов","summary":"Обновлённые таблицы очереди для руководителя и тип плана «Адаптация в новой роли».","images":[],"features":["Добавить тип плана «Адаптация в новой роли»","Обновление таблиц «Ожидают план» и «Исключённые» у руководителя"]},{"id":"initiative-46","quarter":1,"release":null,"module":"assessment","modules":[],"title":"Проверка профилей перед оценкой 360°","summary":"Администратор сможет до назначения увидеть категории респондентов без профиля компетенций.","detail":"Недостающий профиль можно добавить ещё при настройке оценки. Это помогает применить к каждой категории респондентов правила кампании, заданные администратором.","images":[{"alt":"Выбор категорий респондентов для оценки 360°","src":"../assets/f0694d6ecfa9cd78379a.png"}],"features":[]},{"id":"initiative-47","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Сводный отчёт по планам адаптации","summary":"Отчёт будет включать данные по этапам и элементам планов адаптации.","images":[],"features":["Дополнить сводный отчет  по планам данными об этапах и элементах"]},{"id":"initiative-48","quarter":1,"release":null,"module":"onboarding","modules":[],"title":"Сортировка в очереди назначения","summary":"При сортировке по убыванию строки с заполненными значениями показываются перед пустыми.","images":[],"features":[]},{"id":"initiative-49","quarter":1,"release":null,"module":"platform","modules":[],"title":"Выбор столбцов в XLSX-отчётах","summary":"Столбцы группируются по смыслу и листам, чтобы администратору было проще выбрать нужные данные.","images":[],"features":["Группировка колонок по листам в многостраничных отчетах в бэк-офисе","Новый компонент выбора столбцов XLSX-отчетов в интерфейсе","Отображение смысловой группы столбцов отчетов в бэк-офисе","Управление видимостью столбцов в отчётах"]},{"id":"initiative-50","quarter":1,"release":null,"module":"goals","modules":[],"title":"Виджеты статусов целей","summary":"Руководитель сможет выбрать, какие статусы целей команды видеть в виджетах над списком.","images":[],"features":["Настраиваемые виджеты по статусам целей команды"]},{"id":"initiative-51","quarter":1,"release":null,"module":"learning","modules":[],"title":"Удобное прохождение теста на мобильном","summary":"Обновляем адаптивную вёрстку теста курса в мобильном приложении.","images":[],"features":["Адаптивная верстка в мобильном приложении в тесте курса"]},{"id":"initiative-52","quarter":1,"release":null,"module":"portal","modules":[],"title":"Подготовка демостенда Skillaz L&D и Портала","summary":"При создании отдельного демостенда Skillaz L&D на основе существующего будет автоматически создаваться связанная демонстрационная компания Портала.","images":[],"features":[]},{"id":"initiative-53","quarter":1,"release":null,"module":"portal","modules":[],"title":"Настраиваемый список сотрудников","summary":"Настраиваемый состав фильтров, группировок и столбцов, включая ролевой доступ.","images":[],"features":["Настройка фильтров списка сотрудников и доступа к ним по ролям","Настройка группировок и доступа к ним по ролям","Выбор доступных столбцов списка сотрудников"]},{"id":"initiative-54","quarter":1,"release":null,"module":"portal","modules":[],"title":"Ссылки на сотрудников в профиле","summary":"Из поля типа «Сотрудник» можно будет открыть профиль выбранного коллеги.","images":[],"features":[]},{"id":"initiative-55","quarter":1,"release":null,"module":"goals","modules":[],"title":"Цели компании и выгрузка целей","summary":"Выгрузка целей, цели компании в «Моих целях» и уточнение справочников и периодов.","images":[],"features":["Год в названиях чекпоинтов для разных циклов","Выгрузка выбранных целей в Excel","Сохранение архивных значений справочников в заполненных полях","Цели компании в разделе «Мои цели»","Отображение оценки за нужный период"]}],"discovery":[{"id":"discovery-ai-idp","quarter":1,"module":"ai","modules":["idp"],"title":"AI-помощник ИПР","summary":"Помощь с целями развития и подбором действий для индивидуального плана.","detail":"Исследуем, как собирать черновик ИПР на основе результатов оценки 360°, рабочих целей и профиля роли. Помощник сможет предложить практику, взаимодействие с коллегами и обучение из каталога.","images":[{"alt":"Приоритеты развития по результатам оценки 360°","src":"../assets/57b714da537a35d0f5d8.png"},{"alt":"Подготовка ИПР на основе цели и результатов оценки 360°","src":"../assets/c723640f065f72e258ee.png"}],"features":["Черновик ИПР по оценке и рабочим целям","Подбор действий и материалов по принципу 70–20–10"]},{"id":"discovery-ai-admin","quarter":1,"module":"ai","modules":["platform"],"title":"AI-помощник администратора","summary":"Помощь при подготовке планов, курсов и программ из доступных материалов.","detail":"Прорабатываем создание черновика плана, курса или программы из существующих материалов. Отдельный сценарий — проверка того, какие активные назначения затронет массовая замена элемента.","images":[{"alt":"Сборка черновика плана адаптации через AI","src":"../assets/285ba3ceb52b935c20be.png"},{"alt":"Черновик маршрута после подготовки в Skillaz AI","src":"../assets/00cc6c061f8c9f735162.png"}],"features":["Составление черновика из доступных материалов","Проверка влияния массовой замены на назначенные планы"]},{"id":"discovery-ai-onboarding","quarter":1,"module":"ai","modules":["onboarding"],"title":"AI-помощник адаптации","summary":"Помощь сотруднику и руководителю в работе с планом адаптации.","detail":"Прорабатываем сценарии, в которых помощник объясняет текущий этап плана, подсказывает следующий шаг и помогает разобраться с задачами и контрольными точками.","images":[],"features":[]},{"id":"discovery-unified-plan","quarter":1,"module":"platform","modules":["goals","learning","onboarding"],"moduleLabels":{"goals":"Цели"},"title":"Универсальная сущность плана","summary":"Общая структура для планов целей, программ обучения и программ наставничества.","detail":"Исследуем общую модель маршрута, целей и контрольных точек. Состав и правила плана будут зависеть от выбранного типа.","images":[{"alt":"Типы плана в общем редакторе","src":"../assets/436ef9ef7982c30f4655.png"}],"features":["План рабочих целей","Программа обучения и развития","План адаптации","Программа наставничества"]},{"id":"discovery-plan-editor","quarter":1,"module":"onboarding","modules":[],"title":"Переработка редактора плана","summary":"Один редактор для шаблона, черновика и назначенного плана. Руководитель и помощники подбираются по правилам шаблона.","detail":"Сейчас при подготовке планов администратор повторяет одни и те же настройки и вручную подбирает участников. В новом редакторе правила задаются в шаблоне. При добавлении сотрудника в черновик система подбирает состав, а администратор проверяет его и заполняет недостающие роли перед назначением. Это сократит ручную подготовку и ошибки при массовом назначении.","images":[{"alt":"«Основная информация». Описание, сроки, категории и настройки прохождения","src":"../assets/a003c55d36f4274b06c7.png"},{"alt":"«Участники» в шаблоне. Руководитель, автоподбор и роли помощников","src":"../assets/a0731504bc0287450fd5.png"},{"alt":"«Участники» в черновике. Подобранный состав, готовый к назначению","src":"../assets/2393ab1909ac4bbc7e6b.png"},{"alt":"«Участники» в назначенном плане. Руководитель, системные роли и помощники","src":"../assets/56955fd094e1b23e8d78.png"},{"alt":"«Маршрут». Этапы, порядок выполнения и исполнители","src":"../assets/8857aec5cc74834a6e2e.png"},{"alt":"«Задачи участников». Список действий по ролям","src":"../assets/7924116f46e0fbe78cf3.png"},{"alt":"«FAQ». Список вопросов и управление статьями плана","src":"../assets/17dacaf4e084da0a84d2.png"},{"alt":"«Основная информация». Настройка подтверждения ознакомления с планом","src":"../assets/a6f0a2c20835745194ab.png"},{"alt":"Справочник помощников. Бизнес-роли, охват, нагрузка и автоподбор","src":"../assets/f506459cb035db205311.png"}],"features":[{"title":"Основная информация и навигация","detail":"Общие сведения, условия прохождения, завершение и обратная связь собраны в разделе «Основная информация». Во вкладках редактора доступны участники, чек-лист и FAQ. Общие действия зависят от состояния плана и прав пользователя."},{"title":"Категории шаблонов","detail":"Администратор сможет присваивать категории шаблонам, чтобы систематизировать их и упростить поиск и навигацию."},{"title":"Справочник помощников","detail":"Для каждого помощника можно задать несколько бизнес-ролей, охват подразделений и лимит нагрузки. В списке видна текущая нагрузка и участие в автоподборе."},{"title":"Правила подбора участников в шаблоне","detail":"Администратор определяет, кого назначать руководителем — административного, функционального или выбранного вручную. Для помощников задаёт бизнес-роли, число людей и обязательность каждой роли."},{"title":"Автоподбор руководителя и помощников","detail":"При добавлении сотрудника в черновик редактор подбирает руководителя и помощников по правилам шаблона, бизнес-ролям, охвату подразделений и свободной нагрузке. Администратор видит, какие роли ещё нужно заполнить."},{"title":"Проверка и замена участников","detail":"Состав виден отдельно по каждому сотруднику. Перед одиночным или массовым назначением можно вручную заполнить недостающие роли. В назначенном плане замена сохраняет задачи и прогресс."},{"title":"Архивные участники в плане","detail":"Сотрудник видит активных участников. Администратор видит, кто архивирован, и может заменить такого участника с сохранением данных плана."},{"title":"Опросы и обратная связь по ролям","detail":"После завершения плана сотрудник сможет оставить обратную связь о руководителе и помощниках. Администратор выбирает опрос для каждой роли и просматривает результаты из плана."},{"title":"Подтверждение ознакомления с планом","detail":"Сотрудник нажимает «Подтвердить ознакомление», а руководитель и администратор видят факт и дату. Настройка позволяет ограничить выполнение целей или всего плана до подтверждения либо просто зафиксировать ознакомление."},{"title":"Единый чек-лист по этапам и исполнителям","detail":"Текущие задачи переносятся в «Чек-лист» с сохранением содержимого. Отдельно прорабатывается, как показывать действия сотрудника, руководителя и помощников по этапам плана."}]},{"id":"discovery-webinar-ux","quarter":1,"module":"learning","modules":[],"title":"Улучшение UX вебинаров","summary":"Обновление интерфейса вебинаров и упрощение подтверждения явки.","detail":"Изучаем, как сократить число действий при работе с вебинаром и подтверждении явки. В исходных сценариях рассматриваются фиксация присутствия при подключении и подтверждение тренером.","images":[{"alt":"Страница вебинара и ближайшие потоки","src":"../assets/02ee0e20826151dfcee4.png"},{"alt":"Запись на вебинар в мобильном интерфейсе","device":"panel","src":"../assets/2a7d35d948a253d248fc.png"}],"features":[]},{"id":"discovery-object-notifications","quarter":1,"module":"platform","modules":["learning","assessment","onboarding"],"title":"Уведомления внутри объектов","summary":"Управление уведомлениями в самом плане, курсе или оценке.","detail":"Прорабатываем управление списком, статусом, каналами и текстом уведомлений из настроек курса. Исследуем, как распространить этот подход на программы, планы адаптации, опросы и оценки.","images":[{"alt":"Вкладка уведомлений в шаблоне адаптации","src":"../assets/7294dc9c00bd3a3bda1e.png"},{"alt":"Настройка каналов и содержания сообщения","src":"../assets/a2a5fd1d17c71689f3bc.png"}],"features":[]},{"id":"discovery-assessment-players","quarter":1,"module":"learning","modules":["assessment"],"title":"Редизайн прохождения тестов, заданий и SCORM","summary":"Проработка интерфейсов прохождения трёх форматов учебных материалов.","detail":"Исследуем сценарии прохождения тестов, выполнения заданий и работы со SCORM в плеере курса.","images":[{"alt":"Прохождение теста в новом мобильном плеере","device":"mobile","hasFrame":true,"src":"../assets/9e01e6c32ab27b5ae8de.png"},{"alt":"Интерфейс выполнения задания","device":"mobile","hasFrame":true,"src":"../assets/2c9e46f0676e8a48e887.png"},{"alt":"Прохождение SCORM в мобильном плеере","device":"mobile","hasFrame":true,"src":"../assets/614d1366eebfd529af1f.png"}],"features":["Прохождение тестов","Выполнение заданий","Прохождение SCORM"]}],"modules":[{"id":"learning","name":"Обучение"},{"id":"ai","name":"AI"},{"id":"assessment","name":"Оценка"},{"id":"idp","name":"ИПР"},{"id":"onboarding","name":"Адаптация"},{"id":"platform","name":"Платформа и настройки"},{"id":"portal","name":"Портал"},{"id":"goals","name":"Цели и Перфоманс ревью"}]}</script>
+  <script>function initRoadmap(data, navigationOptions = {}) {
+  const allCards = [...data.initiatives, ...data.discovery];
+  const el = (id) => document.getElementById(id);
+  const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[char]);
+  const norm = (value) => String(value ?? '').toLocaleLowerCase('ru').replace(/ё/g, 'е');
+  const label = (id) => data.modules.find((m) => m.id === id)?.name || '';
+  const issueURL = (key) => data.issueBaseURL + encodeURIComponent(key);
+  const plural = (number) => {
+    const n = Math.abs(number) % 100;
+    return number + (n >= 11 && n <= 14 ? ' инициатив' : n % 10 === 1 ? ' инициатива' : n % 10 >= 2 && n % 10 <= 4 ? ' инициативы' : ' инициатив');
+  };
+  const state = {quarter:1, module:'all', scope:'all', client:'', query:''};
+  const dialog = el('detail');
+  const pageMode = data.view;
+  const modeIsInternal = pageMode === 'internal';
+  const clientPreview = !modeIsInternal && (navigationOptions.clientPreview ??
+    (new URLSearchParams(location.search).get('preview') === 'internal'));
+  const dateFormat = new Intl.DateTimeFormat('ru-RU', {day:'numeric', month:'long', timeZone:'UTC'});
+  const selectedQuarter = () => data.quarters.find((quarter) => quarter.id === state.quarter);
+  const releaseRange = ({releases}) => releases[0].version + '–' + releases.at(-1).version;
+  const clientPath = modeIsInternal ? '../client/index.html' : './index.html';
+  let shareFeedback;
+
+  function clientURL() {
+    const url = new URL(navigationOptions.clientShareURL || data.clientShareURL || clientPath, location.href);
+    url.searchParams.delete('preview');
+    url.hash = state.quarter === 1 ? '' : 'q' + state.quarter;
+    return url;
+  }
+
+  function updateModeSwitch() {
+    if (!modeIsInternal && !clientPreview) return;
+    const navigation = el('mode-switch');
+    if (navigationOptions.modeURL) {
+      navigation.querySelector('a').href = navigationOptions.modeURL(modeIsInternal ? 'client' : 'internal', state.quarter);
+      navigation.hidden = false;
+      return;
+    }
+    const url = new URL(modeIsInternal ? clientPath : '../internal/index.html', location.href);
+    if (modeIsInternal) url.searchParams.set('preview','internal');
+    url.hash = state.quarter === 1 ? '' : 'q' + state.quarter;
+    navigation.querySelector('a').href = url.href;
+    navigation.hidden = false;
+  }
+
+  function showShareStatus(message, url) {
+    const status = el('share-status');
+    status.hidden = false;
+    status.textContent = message;
+    clearTimeout(shareFeedback);
+    if (url) {
+      const field = document.createElement('input');
+      field.type = 'url';
+      field.readOnly = true;
+      field.value = url.href;
+      field.setAttribute('aria-label','Ссылка на карту для клиента');
+      status.append(field);
+      field.select();
+      return;
+    }
+    shareFeedback = setTimeout(() => {status.hidden = true;}, 3200);
+  }
+
+  async function shareClientView() {
+    const url = clientURL();
+    const hosted = /^(http|https):$/.test(url.protocol);
+    if (!hosted) {
+      showShareStatus('Ссылка для клиента появится после публикации.');
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(url.href);
+      showShareStatus('Ссылка на клиентскую карту скопирована.');
+    } catch {
+      showShareStatus('Скопируйте ссылку на клиентскую карту',url);
+    }
+  }
+  const readHash = () => {
+    const match = location.hash.match(/^#q([1-4])$/);
+    state.quarter = match ? Number(match[1]) : 1;
+  };
+  const quarterButtons = () => data.quarters.map((quarter) =>
+    '<a class="quarter" href="#q' + quarter.id + '" aria-current="' + (quarter.id === state.quarter) + '"><b>Q' +
+    quarter.id + '</b><span>' + esc(releaseRange(quarter)) + '</span></a>').join('');
+  const releaseLink = (rel) => {
+    const date = rel.date ? '<time datetime="' + esc(rel.date) + '">' +
+      esc(dateFormat.format(new Date(rel.date + 'T12:00:00Z'))) + '</time>' :
+      '<span class="release-date">Дата уточняется</span>';
+    const text = '<strong>' + esc(rel.version) + '</strong>' + date;
+    return modeIsInternal && rel.key ? '<a class="release" href="' + issueURL(rel.key) + '" target="_blank" rel="noopener">' + text + '</a>' :
+      '<div class="release">' + text + '</div>';
+  };
+  const tag = (module, name) => '<span class="module-tag" data-module="' + esc(module) + '">' + esc(name || label(module)) + '</span>';
+  const badge = (value, css) => value ? '<span class="' + css + '">' + esc(value) + '</span>' : '';
+  const metadata = (card) => [card.module, ...card.modules].map((module) => tag(module, card.moduleLabels?.[module])).join('') +
+    (modeIsInternal && card.clients?.length ? badge(card.clients.join(' · '), 'client-tag') : '') +
+    (card.provisional ? badge(card.provisional, 'provisional') : '');
+  const sourceLink = (key) => '<a class="issue-link" href="' + issueURL(key) + '" target="_blank" rel="noopener" aria-label="Открыть задачу ' + esc(key) + '">' + esc(key) + '</a>';
+
+  const renderImage = (image) => '<img src="' + esc(image.src) + '" alt="' + esc(image.alt) + '" loading="lazy" decoding="async">';
+  const phone = (image) => '<span class="phone-frame">' + renderImage(image) + '</span>';
+
+  function cardMarkup(card) {
+    const first = card.images?.[0];
+    const desktop = card.images.find((item) => item.device === 'desktop');
+    const mobile = card.images.find((item) => item.device === 'mobile');
+    const action = ' data-open="' + esc(card.id) + '"';
+    const coverLabel = ' type="button"' + action + ' aria-label="Смотреть макеты: ' + esc(card.title) + '">';
+    const cover = desktop && mobile ? '<button class="cover course-cover"' + coverLabel +
+      '<span class="cover-desktop">' + renderImage(desktop) + '</span>' + phone(mobile) + '</button>' :
+      first ? '<button class="cover"' + coverLabel + renderImage(first) + '</button>' : '';
+    return '<article class="card" data-module="' + esc(card.module) + '">' + cover +
+      '<div class="card-inner"><div class="meta">' + metadata(card) + '</div><h3><button type="button"' + action + '>' + esc(card.title) +
+      '</button></h3><p>' + esc(card.summary) + '</p><div class="card-foot"><button class="more" type="button"' + action +
+      '>Подробнее</button>' + (modeIsInternal && card.key ? sourceLink(card.key) : '') + '</div></div></article>';
+  }
+
+  function refsMarkup(card) {
+    if (!modeIsInternal) return '';
+    const refs = card.key ? '<a href="' + issueURL(card.key) + '" target="_blank" rel="noopener">Открыть ' + esc(card.key) + '</a>' : '';
+    const designs = (card.designs || []).slice(0,4).map((href, i) => '<a href="' + esc(href) +
+      '" target="_blank" rel="noopener">Макет в Figma' + (i ? ' ' + (i + 1) : '') + '</a>').join('');
+    return refs || designs ? '<div class="detail-sources">' + refs + designs + '</div>' : '';
+  }
+
+  function galleryMarkup(images) {
+    if (!images.length) return '';
+    const figure = (item) => (item.device === 'panel' ? '<figure class="portrait">' : '<figure>') +
+      (item.device === 'mobile' && !item.hasFrame ? phone(item) : renderImage(item)) +
+      '<figcaption>' + esc(item.alt) + (item.design ?
+        ' <a href="' + esc(item.design) + '" target="_blank" rel="noopener">Открыть в Figma</a>' : '') + '</figcaption></figure>';
+    const mobile = images.filter((item) => item.device === 'mobile');
+    const desktop = images.filter((item) => item.device === 'desktop');
+    const deviceGallery = mobile.length || desktop.length;
+    const contents = deviceGallery ?
+      (desktop.length ? '<section class="device-pane"><h3>Десктоп</h3>' + desktop.map(figure).join('') + '</section>' : '') +
+      (mobile.length ? '<section class="device-pane"><h3>Мобильный интерфейс</h3><div class="mobile-gallery">' + mobile.map(figure).join('') + '</div></section>' : '') :
+      images.map(figure).join('');
+    const layout = desktop.length && mobile.length ? ' device-gallery both-devices' : deviceGallery ? ' device-gallery' : '';
+    return '<div class="gallery' + layout + '" aria-label="Макеты и скриншоты">' + contents + '</div>';
+  }
+
+  function openCard(id) {
+    const card = allCards.find((item) => item.id === id);
+    if (!card) return;
+    const expanded = card.features.some((item) => typeof item === 'object' && item.detail);
+    dialog.classList.toggle('dialog-wide', expanded);
+    const entries = (card.features || []).map((item) => {
+      const title = esc(typeof item === 'string' ? item : item.title);
+      const link = modeIsInternal && item.key ? '<a href="' + issueURL(item.key) + '" target="_blank" rel="noopener">' + title + '</a>' : title;
+      return item.detail ? '<li><strong>' + link + '</strong><p>' + esc(item.detail) + '</p></li>' : '<li>' + link + '</li>';
+    });
+    const details = entries.length ? '<h3>Что входит</h3><ul' + (expanded ? ' class="expanded-features"' : '') + '>' + entries.join('') + '</ul>' : '';
+    const visuals = galleryMarkup(card.images);
+    const jump = expanded && visuals ? '<button class="more gallery-jump" type="button" data-gallery-jump>К макетам</button>' : '';
+    const sections = expanded ? details + (visuals ? '<h3>Макеты</h3>' + visuals : '') : visuals + details;
+    el('detail-content').innerHTML = '<div class="detail-body" data-module="' + esc(card.module) + '"><div class="meta">' +
+      metadata(card) + '</div><h2 id="detail-title">' + esc(card.title) + '</h2><p>' + esc(card.detail || card.summary) + '</p>' +
+      (card.note ? '<p class="alpha-note">' + esc(card.note) + '</p>' : '') + jump + sections + refsMarkup(card) + '</div>';
+    dialog.showModal();
+    dialog.scrollTop = 0;
+  }
+
+  function showFilters(items) {
+    const chips = [{id:'all',name:'Все модули'}, ...data.modules];
+    el('modules').innerHTML = chips.map((m) => '<button class="pill" type="button" aria-pressed="' +
+      (state.module === m.id) + '" data-module-filter="' + esc(m.id) + '">' + esc(m.name) + '</button>').join('');
+    if (!modeIsInternal) return;
+    const names = [...new Set(items.flatMap((card) => card.clients || []))].sort((a,b) => a.localeCompare(b,'ru'));
+    el('client-choice').innerHTML = '<option value="">Все клиенты</option>' +
+      names.map((name) => '<option value="' + esc(name) + '">' + esc(name) + '</option>').join('');
+    el('client-choice').value = state.client;
+    el('client-choice').disabled = names.length === 0;
+    el('scope').querySelectorAll('button').forEach((button) => button.setAttribute('aria-pressed',String(state.scope === button.dataset.scope)));
+  }
+
+  function filtered(items) {
+    const query = norm(state.query).trim().split(/\s+/).filter(Boolean);
+    return items.filter((card) => {
+      if (state.module !== 'all' && ![card.module, ...(card.modules || [])].includes(state.module)) return false;
+      if (modeIsInternal && state.scope !== 'all' && state.scope !== card.scope) return false;
+      if (modeIsInternal && state.client && !card.clients?.includes(state.client)) return false;
+      const terms = [card.title, card.key, ...card.features.flatMap((story) =>
+        typeof story === 'string' ? [story] : [story.title, story.key])];
+      const target = norm(terms.join(' '));
+      return query.every((term) => target.includes(term));
+    });
+  }
+
+  function renderItems() {
+    const quarter = selectedQuarter();
+    const available = data.initiatives.filter((item) => item.quarter === quarter.id);
+    const visible = filtered(available);
+    const research = data.discovery.filter((item) => item.quarter === quarter.id);
+    const visibleResearch = filtered(research);
+    el('discovery').hidden = !visibleResearch.length;
+    el('discovery-results').textContent = plural(visibleResearch.length);
+    el('discovery-items').innerHTML = visibleResearch.map(cardMarkup).join('');
+    el('results').textContent = plural(visible.length);
+    const hasCards = available.length || research.length;
+    el('filters').hidden = !hasCards;
+    el('initiative-heading').hidden = !available.length || (!visible.length && visibleResearch.length > 0);
+    if (!hasCards) {
+      el('initiatives').innerHTML = '<div class="empty"><h3>Состав квартала ещё формируется</h3><p>Инициативы появятся после планирования квартала.</p></div>';
+      return;
+    }
+    showFilters([...available,...research]);
+    if (!visible.length) {
+      if (visibleResearch.length) {
+        el('initiatives').replaceChildren();
+        return;
+      }
+      el('initiatives').innerHTML = '<div class="empty"><h3>Ничего не найдено</h3><p>Уточните запрос или сбросьте фильтры.</p><button class="more reset" type="button" data-reset>Сбросить фильтры</button></div>';
+      return;
+    }
+    if (available.some((card) => card.release)) {
+      const groups = [...quarter.releases.map((release) => ({id:release.version, title:'Релиз ' + release.version})),{id:null,title:'Ожидают распределения'}];
+      el('initiatives').innerHTML = groups.map(({id,title}) => {
+        const cards = visible.filter((item) => (item.release || null) === id);
+        return cards.length ? '<section><h3 class="group-title">' + esc(title) + '</h3><div class="grid">' + cards.map(cardMarkup).join('') + '</div></section>' : '';
+      }).join('');
+      return;
+    }
+    el('initiatives').innerHTML = '<div class="grid">' + visible.map(cardMarkup).join('') + '</div>';
+  }
+
+  function reset(){
+    Object.assign(state,{module:'all',scope:'all',client:'',query:''});
+    el('query').value = '';
+  }
+  function renderQuarter(){
+    const quarter = selectedQuarter();
+    el('quarters').innerHTML = quarterButtons();
+    updateModeSwitch();
+    el('plan-title').textContent = 'Q' + quarter.id + ' · релизы ' + releaseRange(quarter);
+    el('plan-copy').textContent = quarter.copy;
+    el('plan-state').textContent = quarter.id === 1 ? 'В планировании' : 'Календарь релизов';
+    el('release-strip').innerHTML = quarter.releases.map(releaseLink).join('');
+    renderItems();
+  }
+  function refocus(control, attr, value) {
+    requestAnimationFrame(() => {
+      [...el(control).querySelectorAll('button')].find((button) => button.dataset[attr] === value)?.focus({preventScroll:true});
+    });
+  }
+  const search = el('query');
+  if (modeIsInternal) {
+    search.placeholder = 'Название инициативы или номер задачи';
+    search.labels[0].querySelector('.sr').textContent = 'Поиск по названию инициативы или номеру задачи';
+  }
+  search.addEventListener('input', (e) => {state.query = e.target.value; renderItems();});
+  el('filters').addEventListener('click', (e) => {
+    const module = e.target.closest('[data-module-filter]')?.dataset.moduleFilter;
+    const scope = e.target.closest('[data-scope]')?.dataset.scope;
+    if (module) {state.module = module; renderItems(); refocus('modules','moduleFilter',module);}
+    if (modeIsInternal && scope) {
+      state.scope = scope;
+      if (scope !== 'clients') state.client = '';
+      renderItems();
+    }
+  });
+  el('client-choice')?.addEventListener('change', (e) => {
+    state.client = e.target.value;
+    if (state.client) state.scope = 'clients';
+    renderItems();
+  });
+  el('plan').addEventListener('click', (e) => {
+    const id = e.target.closest('[data-open]')?.dataset.open;
+    if (id) openCard(id);
+    if (e.target.closest('[data-reset]')) {reset(); renderItems(); el('query').focus();}
+  });
+  el('quarters').addEventListener('click', (e) => {
+    if (e.target.closest('.quarter')) requestAnimationFrame(() => el('quarters').querySelector('[aria-current=true]')?.focus({preventScroll:true}));
+  });
+  dialog.querySelector('.close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (e) => {
+    if (e.target === dialog) dialog.close();
+    if (e.target.closest('[data-gallery-jump]')) dialog.querySelector('.gallery')?.scrollIntoView({block:'start'});
+  });
+  el('share-button')?.addEventListener('click', shareClientView);
+  addEventListener('hashchange', () => {readHash();reset();renderQuarter();});
+  readHash();
+  renderQuarter();
+}
+
+function startHostedRoadmap() {
+  const data = JSON.parse(document.getElementById('plan-data').textContent);
+  const internal = data.view === 'internal';
+  const currentURL = new URL(location.href);
+  const root = new URL(internal ? './' : '../', currentURL);
+  const clientShareURL = new URL('client/',root);
+  const clientPreview = !internal && currentURL.searchParams.get('preview') === 'internal';
+
+  if (internal && (currentURL.searchParams.get('view') === 'client' || currentURL.searchParams.get('preview') === 'internal')) {
+    clientShareURL.hash = currentURL.hash;
+    clientShareURL.search = currentURL.searchParams.get('preview') === 'internal' ? '?preview=internal' : '';
+    location.replace(clientShareURL.href);
+    return;
+  }
+  if (internal && (currentURL.hash.startsWith('#access=') || currentURL.searchParams.has('entry')
+      || currentURL.searchParams.get('view') === 'internal')) {
+    if (/^#q[1-4]$/.test(currentURL.hash)) root.hash = currentURL.hash;
+    history.replaceState(null,'',root);
+  }
+
+  function modeURL(mode, quarter) {
+    const url = new URL(mode === 'internal' ? './' : 'client/', root);
+    if (mode === 'client') url.searchParams.set('preview','internal');
+    url.hash = quarter === 1 ? '' : 'q' + quarter;
+    return url.href;
+  }
+
+  initRoadmap(data,{clientPreview,modeURL,clientShareURL:clientShareURL.href});
+}
+
+startHostedRoadmap();</script>
+</body>
+</html>
