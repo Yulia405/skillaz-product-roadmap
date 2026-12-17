@@ -188,7 +188,6 @@ a.release:hover{border-color:#8f78ea}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 :root{--text:#0c0b23;--lemon:#ffc804}
 
-.detail-body .ipr-link{display:inline-flex;align-items:center;gap:8px;margin:12px 0 2px;padding:10px 15px;border-radius:9px;background:#5036a0;color:white;font-size:.92rem;font-weight:650;text-decoration:none}.detail-body .ipr-link:hover{background:#402781}.ipr-link:focus-visible{outline:3px solid #9782f5;outline-offset:3px}
 </style>
   <link rel="preconnect" href="https://raw.githubusercontent.com">
 </head>
@@ -472,12 +471,11 @@ a.release:hover{border-color:#8f78ea}
     });
     const details = entries.length ? '<h3>Что входит</h3><ul' + (expanded ? ' class="expanded-features"' : '') + '>' + entries.join('') + '</ul>' : '';
     const visuals = galleryMarkup(card.images);
-    const prototypeLink = card.id === 'discovery-ai-idp' ? '<a class="ipr-link" target="_blank" rel="noopener noreferrer" href="https://roadmap.skillaz-plans.ru/client-roadmap-2027/ipr/">Открыть прототип <span aria-hidden="true">↗</span></a>' : '';
     const jump = expanded && visuals ? '<button class="more gallery-jump" type="button" data-gallery-jump>К макетам</button>' : '';
     const sections = expanded ? details + (visuals ? '<h3>Макеты</h3>' + visuals : '') : visuals + details;
     el('detail-content').innerHTML = '<div class="detail-body" data-module="' + esc(card.module) + '"><div class="meta">' +
       metadata(card) + '</div><h2 id="detail-title">' + esc(card.title) + '</h2><p>' + esc(card.detail || card.summary) + '</p>' +
-      (card.note ? '<p class="alpha-note">' + esc(card.note) + '</p>' : '') + prototypeLink + jump + sections + refsMarkup(card) + '</div>';
+      (card.note ? '<p class="alpha-note">' + esc(card.note) + '</p>' : '') + jump + sections + refsMarkup(card) + '</div>';
     dialog.showModal();
     dialog.scrollTop = 0;
   }
