@@ -472,7 +472,7 @@ a.release:hover{border-color:#8f78ea}
     });
     const details = entries.length ? '<h3>Что входит</h3><ul' + (expanded ? ' class="expanded-features"' : '') + '>' + entries.join('') + '</ul>' : '';
     const visuals = galleryMarkup(card.images);
-    const prototypeLink = ['discovery-ai-idp','content-audit'].includes(card.id) ? '<a class="ipr-link" target="_blank" rel="noopener noreferrer" href="https://roadmap.skillaz-plans.ru/client-roadmap-2027/'+(card.id==='content-audit'?'content-audit':'ipr')+'/">Открыть прототип <span aria-hidden="true">↗</span></a>' : '';
+    const prototypeLink = card.id === 'discovery-ai-idp' ? '<a class="ipr-link" target="_blank" rel="noopener noreferrer" href="https://roadmap.skillaz-plans.ru/client-roadmap-2027/ipr/">Открыть прототип <span aria-hidden="true">↗</span></a>' : '';
     const jump = expanded && visuals ? '<button class="more gallery-jump" type="button" data-gallery-jump>К макетам</button>' : '';
     const sections = expanded ? details + (visuals ? '<h3>Макеты</h3>' + visuals : '') : visuals + details;
     el('detail-content').innerHTML = '<div class="detail-body" data-module="' + esc(card.module) + '"><div class="meta">' +
